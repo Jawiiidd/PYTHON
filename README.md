@@ -1,5 +1,6 @@
-### PYTHON Rep
+# How to make a cup of tea  
+## Step 1:
+*italics*  
+**bold**  
 
-```
-for i = 0; i < 10; i++
-```
+[https://www.youtube.com/]
