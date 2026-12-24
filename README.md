@@ -25,6 +25,7 @@ Steps:
 11. Enjoy it
 
    _________
-[Click there to find delicious Azerbaijani teas to buy](https://birmarket.az/ru/merchant/6890-tea-of-azerbaijan)
-![Traditional Azerbaijani Tea in an Armudu Glass](https://www.google.com/imgres?q=azerbaijani%20teas&imgurl=https%3A%2F%2Flookaside.fbsbx.com%2Flookaside%2Fcrawler%2Fmedia%2F%3Fmedia_id%3D1432856200187446&imgrefurl=https%3A%2F%2Fwww.facebook.com%2FExperienceAZE%2Fposts%2Fsip-freshly-brewed-azerbaijani-tea-as-you-relax-in-the-stillness-of-nature-in-gu%2F1432856326854100%2F&docid=uaQdls-XesYQYM&tbnid=EuvaNA05zN4IOM&vet=12ahUKEwjV96C1xeyYAxWN7AIHHcM8IMQQnPAOegQIEhAA..i&w=1081&h=1280&hcb=2&ved=2ahUKEwjV96C1xeyYAxWN7AIHHcM8IMQQnPAOegQIEhAA)
+***[Click there to find delicious Azerbaijani teas to buy](https://birmarket.az/ru/merchant/6890-tea-of-azerbaijan)***        
+![Traditional Azerbaijani Tea in an Armudu Glass](https://i.natgeofe.com/n/326e81f6-4a76-4a46-a3a8-6b218255be1a/tea-plantations-in-lankaran-azerbaijan-3.jpg)
+
 
