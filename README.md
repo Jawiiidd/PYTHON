@@ -26,6 +26,8 @@ Steps:
 
    _________
 ***[Click there to find delicious Azerbaijani teas to buy](https://birmarket.az/ru/merchant/6890-tea-of-azerbaijan)***        
-![Traditional Azerbaijani Tea in an Armudu Glass](https://i.natgeofe.com/n/326e81f6-4a76-4a46-a3a8-6b218255be1a/tea-plantations-in-lankaran-azerbaijan-3.jpg)
+![Traditional Azerbaijani Tea in an Armudu Glass](https://i.natgeofe.com/n/326e81f6-4a76-4a46-a3a8-6b218255be1a/tea-plantations-in-lankaran-azerbaijan-3.jpg)    
+[ADDITIONAL IMPORTANT PHOTO](<img width="1448" height="1086" alt="image" src="https://github.com/user-attachments/assets/b24e87c2-088c-436c-8938-0d6cbe1f9cdf" />
+)
 
 
