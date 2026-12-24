@@ -1,19 +1,27 @@
-# How to make a cup of tea  
-to make it bold use ** from both sides --> **bold**  
-to make it italic use * from both sides --> *italic*  
-to make it bold as well as italic use *** from both sides --> ***bold and italic***  
-~~additional~~  
-a line with a code --> `code`     
-  
-+ boil water
-    * carefully
-- prepare tea
-* finish 
-  
-``` print("hello")```  
+# ***How to make a cup of tea***  
+*Prepare a cup of tea by following these steps*  
 
----------
+## Required ingredients:
+* Water
+* A tea bag
+* A kettle
+* A cup
+* A spoon
+* Sugar or lemon (optional)
 
-- [ ] boil water  
-- [ ] add teabag  
-- [x] enjoy it  
+Steps:
+1. Take a *kettle* and fill it with the *water*
+2. Put a *kettle* on to boil
+3. Wait until the *water* boils
+4. Take a clean *cup* and place a *tea bag* inside it
+5. Carefully pour the hot *water* into the *cup*
+6. Wait until the tea steeps
+   + ***Black tea: 3–5 minutes***
+   + ***Green tea: 2–3 minutes***
+7. Remove the *tea bag*
+8. Add *sugar or lemon* if desired
+9. Stir the tea until the ingredients are mixed
+10. Wait several minutes to allow the tea to cool to a comfortable drinking temperature
+11. Enjoy it
+
+
