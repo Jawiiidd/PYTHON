@@ -5,7 +5,7 @@ I would describe myself as a curious, dedicated and hard-working person who trie
 --------------       
   
 # 2.Academic interests  
-I am interested in studying ***Mathematics and English***, since by doing so I am preparing myself for future circumstances where I have to communicate in English and laying a foundation for my future bachelor studies, specifically in *Computer Science or Cyber Security.
+I am interested in studying ***Mathematics and English***, since by doing so I am preparing myself for future circumstances where I have to communicate in English and laying a foundation for my future bachelor studies, specifically in *Computer Science or Cyber Security.*
 ----------------------
 # 3.Skills & Languages  
 ### Skills:
