@@ -1,11 +1,11 @@
 # 1.About *Me*  
 
-My name is ***Javid Mammadli***, and I am from *Azerbaijan*. I am currently studying in high school,in Baku, No. 179.  
-I would describe myself as a curious, dedicated and hard-working person who tries step out of my comfort zone to grow both academically and personally.  
+My name is ***Javid Mammadli***, and I am from *Azerbaijan*. I am currently studying in high school,in Baku, No. 179.
+I would describe myself as a curious, dedicated and hard-working person who tries step out of my comfort zone to grow both academically and personally.
 --------------       
   
 # 2.Academic interests  
-**I am interested in studying ***Mathematics and English***, since by doing so I am preparing myself for future circumstances where I have to communicate in English and laying a foundation for my future bachelor studies, specifically in *Computer Science or Cyber Security.*  
+I am interested in studying ***Mathematics and English***, since by doing so I am preparing myself for future circumstances where I have to communicate in English and laying a foundation for my future bachelor studies, specifically in *Computer Science or Cyber Security.
 ----------------------
 # 3.Skills & Languages  
 ### Skills:
