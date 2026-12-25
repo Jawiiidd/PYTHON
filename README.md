@@ -39,4 +39,7 @@ I am currently learning Mathematics, along with other school subjects. And worki
 # 7. Projects & Experience
 + Volunteered at major international sporting events, including Formula 1, World Wrestling Championships, International Swimming Competitions, and UEFA Football Events.
 + Served(and still serving) as an Eco-Volunteer at the Ministry of Ecology and Natural Resources of Azerbaijan, participating in environmental initiatives, tree planting, beach clean-ups, and educational activities.
-+ 
+---------------------------
+# 8. Contact
+1. E-mail: cavidmammadli55@gmail.com
+2. [LinkedIn]( https://www.linkedin.com/in/javid-mammadli-090135397?utm_source=share_via&utm_content=profile&utm_medium=member_android)
