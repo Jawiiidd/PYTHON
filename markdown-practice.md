@@ -9,7 +9,7 @@
 * A spoon
 * Sugar or lemon (optional)
 
-Steps:
+##Steps:
 1. Take a *kettle* and fill it with the *water*
 2. Put a *kettle* on to boil
 3. Wait until the *water* boils, usually about **5 to 10 minutes**
